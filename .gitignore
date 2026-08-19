@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Model (too large for GitHub — use Git LFS or upload separately)
+backend/models/model.keras
+
+# Environment
+.env
+*.env.local
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
